@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tarifs — CapNoor</title>
+<meta name="description" content="Tarifs des prestations web et digitales de CapNoor, Jamal Hamdi, consultant independant a Oujda." />
+<style>
+  :root{
+    --ink:#0d1f1a; --deep:#0b1f1a; --deep2:#12211d; --line:#d7ece5; --muted:#5d7871;
+    --mint:#12b981; --mint-soft:#e7f7f1; --gold:#c9a227; --card:#ffffff; --bg:#f4f8f6;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px 40px}
+  header{background:var(--deep);color:#eaf6f1;padding:26px 16px 30px;margin:0 -16px 22px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(160deg,#1fd39a,#0e8f68);display:flex;align-items:center;justify-content:center;font-weight:800;color:#06231b;font-size:19px}
+  .brand b{font-size:17px;letter-spacing:.4px}
+  .brand span{display:block;font-size:11.5px;color:#9dc4b7;letter-spacing:.3px}
+  header h1{font-size:24px;margin:18px 0 6px;line-height:1.25}
+  header p{margin:0;color:#a9cdc0;font-size:13.5px;max-width:46ch}
+  .note{background:var(--mint-soft);border:1px solid #c8ebdd;color:#14614a;border-radius:12px;padding:11px 13px;font-size:13px;margin:0 0 18px}
+  .grp{font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin:22px 0 8px}
+  ul.svc{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  ul.svc li{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:start;padding:14px 15px;border-bottom:1px solid #eaf3ef}
+  ul.svc li:last-child{border-bottom:0}
+  .s{font-weight:650;font-size:14.5px}
+  .d{color:var(--muted);font-size:12.8px;margin-top:3px;max-width:52ch}
+  .p{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;font-size:14.5px;color:#0b4f3c;align-self:center}
+  .p.empty{border:1px dashed #c9a227;color:#8a6d12;background:#fdf8e7;border-radius:8px;padding:5px 9px;font-weight:600;font-size:12.5px}
+  .cta{margin:26px 0 0;background:var(--deep2);color:#eaf6f1;border-radius:16px;padding:18px}
+  .cta b{display:block;font-size:15.5px;margin-bottom:4px}
+  .cta p{margin:0 0 14px;color:#a9cdc0;font-size:13px}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border-radius:10px;padding:11px 15px;font-weight:650;font-size:13.5px}
+  .btn.wa{background:#25d366;color:#06281a}
+  .btn.mail{background:rgba(255,255,255,.1);color:#eaf6f1;border:1px solid rgba(255,255,255,.2)}
+  footer{margin-top:22px;color:var(--muted);font-size:11.8px;text-align:center;line-height:1.6}
+  @media (max-width:430px){
+    header h1{font-size:21px}
+    ul.svc li{grid-template-columns:1fr;gap:6px}
+    .p{justify-self:start}
+  }
+  @media print{
+    body{background:#fff;font-size:12px}
+    header{background:#fff;color:#0d1f1a;border-bottom:2px solid #0d1f1a;padding:0 0 10px;margin:0 0 14px}
+    header p{color:#444}
+    .brand span{color:#444}
+    .mark{background:#0d1f1a;color:#fff}
+    .note{display:none}
+    .cta{background:#fff;color:#0d1f1a;border:1px solid #bbb;border-radius:8px}
+    .cta p{color:#444}
+    .btn{color:#0d1f1a;background:#fff;border:1px solid #bbb}
+    ul.svc li{padding:9px 0;border-bottom:1px solid #ddd}
+    ul.svc{border:0;border-radius:0}
+    .p{color:#0d1f1a}
+    .p.empty{border:1px solid #999;background:#fff;color:#333}
+    footer{margin-top:14px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="mark">C</div>
+      <div><b>CAPNOOR</b><span>Jamal Hamdi &middot; consultant ind&eacute;pendant</span></div>
+    </div>
+    <h1>Tarifs des prestations</h1>
+    <p>Sites web, visibilit&eacute; sur Google, prise de rendez-vous et r&eacute;seaux sociaux pour les entreprises au Maroc. Prix en dirhams, hors h&eacute;bergement et nom de domaine.</p>
+  </header>
+
+  <div class="note" id="note">Chaque prix est donn&eacute; &agrave; titre indicatif apr&egrave;s audit. Le devis final d&eacute;pend du contenu &agrave; mettre en ligne.</div>
+
+  <div class="grp">Site et visibilit&eacute;</div>
+  <ul class="svc" id="list1"></ul>
+
+  <div class="grp">Fonctions qui font venir des clients</div>
+  <ul class="svc" id="list2"></ul>
+
+  <div class="grp">Suivi</div>
+  <ul class="svc" id="list3"></ul>
+
+  <div class="cta">
+    <b>Une question sur un prix&nbsp;?</b>
+    <p>Envoyez-moi le nom de l&rsquo;entreprise et je vous r&eacute;ponds avec un devis pr&eacute;cis, g&eacute;n&eacute;ralement dans la journ&eacute;e.</p>
+    <div class="btns">
+      <a class="btn wa" href="https://wa.me/212663319446">WhatsApp&nbsp;: 06 63 31 94 46</a>
+      <a class="btn mail" href="mailto:djamel159@gmail.com?subject=Demande%20de%20devis%20CapNoor">djamel159@gmail.com</a>
+    </div>
+  </div>
+
+  <footer>
+    CapNoor &middot; Jamal Hamdi, consultant ind&eacute;pendant &middot; Oujda, Maroc<br>
+    Tarifs valables au Maroc, en dirhams. H&eacute;bergement et nom de domaine factur&eacute;s au r&eacute;el.
+  </footer>
+</div>
+
+<script>
+/* ---------------------------------------------------------------
+   LES SEULS CHAMPS A REMPLIR : le prix de chaque prestation, en dirhams.
+   Laissez la chaine vide ("") : la ligne affiche « a completer ».
+   --------------------------------------------------------------- */
+var TARIFS = {
+  site:      "",   /* Site web complet (vitrine, telephone, WhatsApp, carte) */
+  https:     "",   /* Passage en HTTPS */
+  mobile:    "",   /* Mise en page pour telephone */
+  google:    "",   /* Creation et optimisation de la fiche Google */
+  whatsapp:  "",   /* Bouton WhatsApp sur le site */
+  booking:   "",   /* Prise de rendez-vous en ligne */
+  email:     "",   /* Adresse email visible et formulaire */
+  social:    "",   /* Gestion des pages Instagram, TikTok, Facebook */
+  monthly:   ""    /* Suivi et amelioration continue, par mois */
+};
+
+var SERVICES = [
+  ["list1", [
+    ["site", "Site web complet", "Vitrine de 4 &agrave; 6 pages : accueil, services, &agrave; propos, contact. Nom de domaine, h&eacute;bergement et mise en ligne compris."],
+    ["https", "Passage en HTTPS", "Certificat et redirection : le navigateur n&rsquo;affiche plus &laquo;&nbsp;non s&eacute;curis&eacute;&nbsp;&raquo; et Google vous fait confiance."],
+    ["mobile", "Mise en page pour t&eacute;l&eacute;phone", "Le site se lit et se clique sur un t&eacute;l&eacute;phone, l&agrave; o&ugrave; viennent la plupart de vos visiteurs."],
+    ["google", "Fiche Google", "Cr&eacute;ation ou optimisation de la fiche &eacute;tablissement : horaires, photos, zone, avis. C&rsquo;est ce que vos clients voient en premier."]
+  ]],
+  ["list2", [
+    ["whatsapp", "Bouton WhatsApp", "Un bouton visible sur chaque page : le client vous &eacute;crit en un clic, sans copier un num&eacute;ro."],
+    ["booking", "Prise de rendez-vous en ligne", "Le client choisit son cr&eacute;neau seul, y compris le soir. Vous recevez la demande, vous confirmez."],
+    ["email", "Email visible et formulaire", "Une adresse claire et un formulaire simple, pour ne plus perdre les demandes qui arrivent apr&egrave;s la fermeture."],
+    ["social", "Gestion des pages", "Instagram, TikTok et Facebook reli&eacute;s au site, avec un rythme de publication tenu chaque mois."]
+  ]],
+  ["list3", [
+    ["monthly", "Suivi et am&eacute;lioration continue", "Mesure mensuelle du site, corrections, mises &agrave; jour, et un point clair sur ce qui progresse. Par mois."]
+  ]]
+];
+
+function money(v) {
+  var n = String(v || "").replace(/[^0-9]/g, "");
+  if (!n) return null;
+  return Number(n).toLocaleString("fr-FR").replace(/\u202f/g, " ") + " DH";
+}
+SERVICES.forEach(function (group) {
+  var ul = document.getElementById(group[0]);
+  ul.innerHTML = group[1].map(function (row) {
+    var key = row[0], title = row[1], desc = row[2];
+    var price = money(TARIFS[key]);
+    return '<li><div><div class="s">' + title + '</div><div class="d">' + desc + '</div></div>' +
+      (price ? '<div class="p">' + price + '</div>' : '<div class="p empty">&agrave; compl&eacute;ter</div>') + '</li>';
+  }).join("");
+});
+</script>
+</body>
+</html>
